@@ -1,0 +1,6 @@
+{
+  "name": "Le Quiz",
+  "description": "Jeu de quiz multijoueur en temps réel avec salon d'attente, chat en direct, questions QCM, médias et réponses libres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
